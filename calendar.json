@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:15:26.478047+00:00",
+  "updated": "2026-11-29T16:20:25.426962+00:00",
   "events": [
     {
       "summary": "Mands",
@@ -509,6 +509,13 @@
       "summary": "Massage - R 3",
       "dtstart": "20260716T101500",
       "dtend": "20260716T104500",
+      "location": "",
+      "description": ""
+    },
+    {
+      "summary": "Ben Bater",
+      "dtstart": "20261215T100000",
+      "dtend": "20261215T110000",
       "location": "",
       "description": ""
     },
