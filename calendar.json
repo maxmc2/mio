@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T12:55:24.692838+00:00",
+  "updated": "2026-12-01T13:00:58.519195+00:00",
   "events": [
     {
       "summary": "Mands",
@@ -446,6 +446,13 @@
       "summary": "Carl Denham",
       "dtstart": "20260520T130000",
       "dtend": "20260520T140000",
+      "location": "",
+      "description": ""
+    },
+    {
+      "summary": "Theo Naziridis",
+      "dtstart": "20261208T130000",
+      "dtend": "20261208T140000",
       "location": "",
       "description": ""
     },
