@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:20:29.939588+00:00",
+  "updated": "2026-12-02T16:25:20.681003+00:00",
   "events": [
     {
       "summary": "Mands",
@@ -299,6 +299,13 @@
       "summary": "Drew\u2019s bday",
       "dtstart": "20201116T100000",
       "dtend": "20201116T110000",
+      "location": "",
+      "description": ""
+    },
+    {
+      "summary": "Josh",
+      "dtstart": "20261216T100000",
+      "dtend": "20261216T110000",
       "location": "",
       "description": ""
     },
