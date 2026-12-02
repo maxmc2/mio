@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T21:00:54.929862+00:00",
+  "updated": "2026-12-02T21:05:25.209610+00:00",
   "events": [
     {
       "summary": "Mands",
@@ -115,8 +115,8 @@
     },
     {
       "summary": "Sallie - Bua Thai",
-      "dtstart": "20261202T100000",
-      "dtend": "20261202T110000",
+      "dtstart": "20261210T094500",
+      "dtend": "20261210T104500",
       "location": "",
       "description": ""
     },
