@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T12:30:43.224755+00:00",
+  "updated": "2026-12-02T12:35:25.187923+00:00",
   "events": [
     {
       "summary": "Mands",
@@ -383,6 +383,13 @@
       "summary": "CK Carpets - LP1 claim",
       "dtstart": "20260501",
       "dtend": "20260502",
+      "location": "",
+      "description": ""
+    },
+    {
+      "summary": "Easylife",
+      "dtstart": "20261210T120000",
+      "dtend": "20261210T130000",
       "location": "",
       "description": ""
     },
