@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T16:50:29.163377+00:00",
+  "updated": "2026-12-02T16:55:19.841091+00:00",
   "events": [
     {
       "summary": "Mands",
@@ -469,6 +469,13 @@
       "dtend": "20261208T140000",
       "location": "",
       "description": ""
+    },
+    {
+      "summary": "Christine Lawrence",
+      "dtstart": "20261208T120000",
+      "dtend": "20261208T130000",
+      "location": "",
+      "description": "07817418303"
     },
     {
       "summary": "Massage - R 3",
