@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:40:27.097415+00:00",
+  "updated": "2026-12-07T17:45:27.661180+00:00",
   "events": [
     {
       "summary": "Mands",
@@ -222,6 +222,13 @@
       "summary": "John Kreis",
       "dtstart": "20260909T150000",
       "dtend": "20260909T160000",
+      "location": "",
+      "description": ""
+    },
+    {
+      "summary": "Paula\u2019s",
+      "dtstart": "20261210T130000",
+      "dtend": "20261210T140000",
       "location": "",
       "description": ""
     },
