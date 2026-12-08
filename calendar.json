@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:30:42.720613+00:00",
+  "updated": "2026-12-08T12:35:20.475913+00:00",
   "events": [
     {
       "summary": "Mands",
@@ -446,6 +446,13 @@
       "summary": "Mark poker birthday",
       "dtstart": "20211004T110000",
       "dtend": "20211004T120000",
+      "location": "",
+      "description": ""
+    },
+    {
+      "summary": "Dr Hamid",
+      "dtstart": "20261209T140000",
+      "dtend": "20261209T150000",
       "location": "",
       "description": ""
     },
