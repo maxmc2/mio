@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T11:40:26.702974+00:00",
+  "updated": "2026-12-08T11:45:26.756759+00:00",
   "events": [
     {
       "summary": "Mands",
@@ -558,6 +558,13 @@
       "summary": "Mands",
       "dtstart": "20261028T093000",
       "dtend": "20261028T103000",
+      "location": "",
+      "description": ""
+    },
+    {
+      "summary": "James Anderson",
+      "dtstart": "20261216T170000",
+      "dtend": "20261216T180000",
       "location": "",
       "description": ""
     },
