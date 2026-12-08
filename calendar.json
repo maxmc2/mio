@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T00:00:53.269885+00:00",
+  "updated": "2026-12-08T00:05:26.257049+00:00",
   "events": [
     {
       "summary": "Mands",
@@ -236,6 +236,13 @@
       "summary": "John Perkins",
       "dtstart": "20261126T133000",
       "dtend": "20261126T143000",
+      "location": "",
+      "description": ""
+    },
+    {
+      "summary": "WDL paperwork",
+      "dtstart": "20261209T150000",
+      "dtend": "20261209T160000",
       "location": "",
       "description": ""
     },
