@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T13:20:26.697673+00:00",
+  "updated": "2026-12-10T13:25:21.242683+00:00",
   "events": [
     {
       "summary": "Mands",
@@ -264,6 +264,13 @@
       "summary": "Massage room 3",
       "dtstart": "20260430T100000",
       "dtend": "20260430T110000",
+      "location": "",
+      "description": ""
+    },
+    {
+      "summary": "Mark Spaulding",
+      "dtstart": "20261215T160000",
+      "dtend": "20261215T170000",
       "location": "",
       "description": ""
     },
