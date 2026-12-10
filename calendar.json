@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:40:27.412058+00:00",
+  "updated": "2026-12-10T11:45:31.361695+00:00",
   "events": [
     {
       "summary": "Mands",
@@ -201,6 +201,13 @@
       "summary": "Massage - R 3",
       "dtstart": "20261015T110000",
       "dtend": "20261015T113000",
+      "location": "",
+      "description": ""
+    },
+    {
+      "summary": "Chiropractor",
+      "dtstart": "20261216T144000",
+      "dtend": "20261216T154000",
       "location": "",
       "description": ""
     },
