@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:55:19.714032+00:00",
+  "updated": "2026-12-17T00:00:34.466863+00:00",
   "events": [
     {
       "summary": "Mands",
@@ -271,6 +271,13 @@
       "summary": "Mark Spaulding",
       "dtstart": "20261215T160000",
       "dtend": "20261215T170000",
+      "location": "",
+      "description": ""
+    },
+    {
+      "summary": "Chiropractor",
+      "dtstart": "20270121T110000",
+      "dtend": "20270121T120000",
       "location": "",
       "description": ""
     },
