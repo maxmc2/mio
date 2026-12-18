@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:35:18.001439+00:00",
+  "updated": "2026-12-18T16:40:32.866508+00:00",
   "events": [
     {
       "summary": "Mands",
@@ -775,6 +775,13 @@
       "summary": "Kyoko",
       "dtstart": "20260521T100000",
       "dtend": "20260521T110000",
+      "location": "",
+      "description": ""
+    },
+    {
+      "summary": "Peter Jordan",
+      "dtstart": "20261222T140000",
+      "dtend": "20261222T143000",
       "location": "",
       "description": ""
     },
